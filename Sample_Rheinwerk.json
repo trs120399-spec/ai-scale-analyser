@@ -1,0 +1,141 @@
+{
+  "v": 3,
+  "co": {
+    "name": "Rheinwerk Antriebstechnik GmbH (sample)",
+    "emp": 480,
+    "rev": 110,
+    "ind": "Motor vehicles",
+    "disc": 9
+  },
+  "s": {
+    "d1": 3,
+    "d2": 3,
+    "d3": 3,
+    "d4": 2,
+    "d5": 2,
+    "d6": 3
+  },
+  "t": {
+    "d1": 3,
+    "d2": 3,
+    "d3": 3,
+    "d4": 2,
+    "d5": 2,
+    "d6": 3
+  },
+  "q": {},
+  "mode": "quick",
+  "ucs": [
+    {
+      "id": "u1",
+      "name": "Camera inspection of gear teeth, line 3",
+      "type": "vis",
+      "g": {},
+      "pot": "1.2816",
+      "pool": 3.0,
+      "share": 0,
+      "safety": false
+    },
+    {
+      "id": "u2",
+      "name": "Bearing failure prediction, test benches",
+      "type": "pdm",
+      "g": {},
+      "pot": "0.8416",
+      "pool": 1.5,
+      "share": 0,
+      "safety": false
+    },
+    {
+      "id": "u3",
+      "name": "Heat-treatment furnace energy optimisation",
+      "type": "proc",
+      "g": {},
+      "pot": "1.2816",
+      "pool": 4.5,
+      "share": 20,
+      "safety": false
+    },
+    {
+      "id": "u4",
+      "name": "Shift scheduling with demand forecast",
+      "type": "plan",
+      "g": {},
+      "pot": "0",
+      "pool": 3.0,
+      "share": 0,
+      "safety": false
+    },
+    {
+      "id": "u5",
+      "name": "Service and quote copilot for sales",
+      "type": "gen",
+      "g": {},
+      "pot": "0.8416",
+      "pool": 1.2,
+      "share": 40,
+      "safety": false
+    },
+    {
+      "id": "u6",
+      "name": "Adaptive light curtain at press 7",
+      "type": "safe",
+      "g": {},
+      "pot": "0.8416",
+      "pool": 2.0,
+      "share": 0,
+      "safety": true
+    }
+  ],
+  "act": "u1",
+  "strat": "S2",
+  "ex": [],
+  "seen": {
+    "tour": 1
+  },
+  "team": [
+    {
+      "id": "r1",
+      "name": "Plant manager",
+      "role": "Operations",
+      "s": {
+        "d1": 3,
+        "d2": 3,
+        "d3": 3,
+        "d4": 2,
+        "d5": 2,
+        "d6": 3
+      }
+    },
+    {
+      "id": "r2",
+      "name": "Head of IT/OT",
+      "role": "IT",
+      "s": {
+        "d1": 3,
+        "d2": 2,
+        "d3": 4,
+        "d4": 2,
+        "d5": 2,
+        "d6": 3
+      }
+    },
+    {
+      "id": "r3",
+      "name": "Managing director",
+      "role": "Management",
+      "s": {
+        "d1": 4,
+        "d2": 3,
+        "d3": 3,
+        "d4": 3,
+        "d5": 2,
+        "d6": 3
+      }
+    }
+  ],
+  "cfg": {
+    "fc": 90,
+    "types": {}
+  }
+}

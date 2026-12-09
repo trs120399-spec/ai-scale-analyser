@@ -1,0 +1,185 @@
+{
+ "v": 3,
+ "co": {
+  "name": "Huber Präzisionstechnik GmbH",
+  "emp": 85,
+  "rev": 14,
+  "ind": "Machinery",
+  "disc": 8
+ },
+ "s": {
+  "d1": 2,
+  "d2": 3,
+  "d3": 3,
+  "d4": 2,
+  "d5": 2,
+  "d6": 1
+ },
+ "t": {
+  "d1": 2,
+  "d2": 3,
+  "d3": 3,
+  "d4": 2,
+  "d5": 2,
+  "d6": 1
+ },
+ "q": {},
+ "mode": "quick",
+ "ucs": [
+  {
+   "id": "sbt5kn4",
+   "name": "Kamera-Prüfung Drehteile, Linie 2",
+   "type": "vis",
+   "g": {},
+   "pot": "1.2816",
+   "pool": 2.5,
+   "share": 0,
+   "safety": false,
+   "eur": {
+    "on": true,
+    "ben": 0.114,
+    "setup": 0.059,
+    "run": 0.012
+   },
+   "calcOpen": true,
+   "calc": {
+    "scrap": 380,
+    "scrapP": 30
+   },
+   "costOpen": true,
+   "cost": {
+    "sw": 18,
+    "hw": 12,
+    "lic": 6,
+    "mnt": 2,
+    "staff": 4,
+    "int": 10,
+    "sec": 4,
+    "data": 8,
+    "train": 4,
+    "wc": 3
+   },
+   "act": {
+    "safe": "n",
+    "work": "n",
+    "emo": "n",
+    "talk": "n",
+    "mon": "n"
+   },
+   "trk": [
+    {
+     "q": "2027-Q3",
+     "ben": 0.014,
+     "cost": 0.003,
+     "note": "Anlauf: 3 Wochen Kalibrierung, Falschausschleusung zu hoch"
+    },
+    {
+     "q": "2027-Q4",
+     "ben": 0.022,
+     "cost": 0.003,
+     "note": "Schwellwerte angepasst, Werker akzeptieren das System"
+    }
+   ]
+  },
+  {
+   "id": "xacpjyb",
+   "name": "Ausfallvorhersage 5-Achs-Zentren",
+   "type": "pdm",
+   "g": {},
+   "pot": "0.8416",
+   "pool": 3,
+   "share": 0,
+   "safety": false,
+   "eur": {
+    "on": true,
+    "ben": 0.029,
+    "setup": 0.143,
+    "run": 0.03
+   },
+   "calcOpen": true,
+   "calc": {
+    "dt": 160,
+    "dtC": 450,
+    "dtP": 40
+   },
+   "costOpen": true,
+   "cost": {
+    "sw": 35,
+    "hw": 40,
+    "int": 30,
+    "sec": 10,
+    "data": 15,
+    "train": 8,
+    "wc": 5,
+    "lic": 14,
+    "mnt": 6,
+    "staff": 10
+   },
+   "act": {
+    "safe": "n",
+    "work": "n",
+    "emo": "n",
+    "talk": "n",
+    "mon": "y"
+   }
+  },
+  {
+   "id": "kujin6m",
+   "name": "KI-Assistent für Angebote",
+   "type": "gen",
+   "g": {},
+   "pot": "0.8416",
+   "pool": 1.5,
+   "share": 30,
+   "safety": false,
+   "eur": {
+    "on": true,
+    "ben": 0.038,
+    "setup": 0.041,
+    "run": 0.017
+   },
+   "calcOpen": true,
+   "calc": {
+    "hrs": 15,
+    "rate": 55
+   },
+   "costOpen": true,
+   "cost": {
+    "sw": 15,
+    "int": 10,
+    "sec": 3,
+    "data": 5,
+    "train": 5,
+    "wc": 3,
+    "lic": 12,
+    "staff": 5
+   },
+   "act": {
+    "safe": "n",
+    "work": "n",
+    "emo": "n",
+    "talk": "y",
+    "mon": "n"
+   }
+  }
+ ],
+ "act": "sbt5kn4",
+ "strat": "S2",
+ "ex": [],
+ "seen": {
+  "home": 1,
+  "tour": 1,
+  "rtour": 1,
+  "usecase": 1,
+  "todo": 1,
+  "report": 1,
+  "about": 1
+ },
+ "team": [],
+ "cfg": {
+  "fc": 100,
+  "types": {}
+ },
+ "sites": [],
+ "done": {}
+}
