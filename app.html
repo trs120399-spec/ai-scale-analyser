@@ -1992,7 +1992,7 @@ if(W.seen.tour&&!_sh)setTimeout(()=>{if(!TS&&!document.querySelector("dialog[ope
 if(!W.seen.tour)setTimeout(()=>openDlg("Welcome to AI Scale Analyser",`<p>Decide which AI pilots are worth scaling. Answer a few simple questions about your company and your AI ideas, and get a clear answer for each one.</p><div class="row" style="margin-top:12px"><button class="btn pri" id="wWz">Start guided setup (3 min)</button><button class="btn" id="wEx">Look at an example first</button><button class="btn" id="wTour">Take the 1-minute tour</button><button class="btn ghost" id="wSkip">Skip</button></div>`)||(()=>{$("wTour").onclick=()=>{closeDlg();startTour("start")};$("wWz").onclick=()=>{closeDlg();W.seen.tour=1;openWizard()};$("wEx").onclick=()=>{closeDlg();$("demo").click()};$("wSkip").onclick=()=>{closeDlg();W.seen.tour=1;save()}})(),400);
 }
 
-if("serviceWorker" in navigator&&location.protocol.startsWith("http")&&(()=>{try{return window.top===window}catch(e){return false}})()){addEventListener("load",()=>{navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(()=>{})})}
+if("serviceWorker" in navigator&&location.protocol.startsWith("http")&&(()=>{try{return window.top===window}catch(e){return false}})()){addEventListener("load",()=>{navigator.serviceWorker.register("sw.js",{scope:"./",updateViaCache:"none"}).catch(()=>{})})}
 </script>
 </body>
 </html>

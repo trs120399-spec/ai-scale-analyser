@@ -248,7 +248,7 @@ for(let j=i+1;j<N.length;j++){const b=N[j],d2=(a.x-b.x)**2+(a.y-b.y)**2;if(d2<18
 for(const a of N){x.fillStyle=a.o?"rgba(244,114,182,.9)":"rgba(165,243,252,.8)";x.beginPath();x.arc(a.x,a.y,a.r,0,7);x.fill()}if(!RM&&!document.hidden)requestAnimationFrame(frame)};
 size();frame();addEventListener("resize",size);document.addEventListener("visibilitychange",()=>{if(!document.hidden&&!RM)requestAnimationFrame(frame)});
 document.querySelectorAll(".vc .dl").forEach(b=>b.onclick=()=>{const v=b.closest(".vc").querySelector("video");v.src=b.dataset.src;v.removeAttribute("poster");v.play().catch(()=>{})});
-if("serviceWorker" in navigator&&location.protocol.startsWith("http")&&(()=>{try{return window.top===window}catch(e){return false}})())addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+if("serviceWorker" in navigator&&location.protocol.startsWith("http")&&(()=>{try{return window.top===window}catch(e){return false}})())addEventListener("load",()=>navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).catch(()=>{}));
 }
 </script>
 <script>(()=>{const b=document.getElementById("heroPlay"),v=document.getElementById("heroFilm");if(b&&v)b.addEventListener("click",e=>{e.preventDefault();v.scrollIntoView({behavior:"smooth",block:"center"});v.play().catch(()=>{})})})()</script>
